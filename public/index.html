@@ -1,0 +1,31 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Neo Bank | Your money, in focus</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#overview"><span class="logo">n<span>.</span></span><strong>neo<span>bank</span></strong></a>
+    <div class="workspace"><span class="avatar">AR</span><div><b>Personal account</b><small>USD account</small></div></div>
+    <nav aria-label="Main navigation">
+      <span class="nav-label">WORKSPACE</span>
+      <button class="nav active" data-view="overview"><span>▦</span> Overview</button>
+      <button class="nav" data-view="accounts"><span>▤</span> Accounts</button>
+      <button class="nav" data-view="cards"><span>▣</span> Cards</button>
+      <button class="nav" data-view="transfers"><span>⇄</span> Move money</button>
+      <button class="nav" data-view="activity"><span>≡</span> Transactions</button>
+    </nav>
+    <div class="side-bottom"><div class="demo"><i></i> Demo environment<small>Simulated funds only</small></div><div class="profile"><span class="avatar">AR</span><div><b>Atharva</b><small>Personal banking</small></div></div></div>
+  </aside>
+  <main>
+    <header class="topbar"><span id="breadcrumb">Overview</span><span class="currency">🇺🇸 &nbsp; USD <span class="muted">·</span> United States</span></header>
+    <div class="content" id="content"></div>
+  </main>
+  <dialog id="dialog"><form id="modal-form"><button type="button" class="close" aria-label="Close">×</button><div id="modal-content"></div></form></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

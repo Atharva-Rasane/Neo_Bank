@@ -1,0 +1,6 @@
+﻿{
+  "name": "neo-bank",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": { "start": "node server.js", "test": "node --check server.js && node --check public/app.js" }
+}
